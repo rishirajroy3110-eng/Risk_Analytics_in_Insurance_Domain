@@ -1,0 +1,2145 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0708.1337                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='76b1d3a5d4217585520c3f1f422f790a48bf35ebc81eddacd8b8dc54d259d365' _.fcp.WorkbookFingerprinting.true...creator-author-id='76b1d3a5d4217585520c3f1f422f790a48bf35ebc81eddacd8b8dc54d259d365' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='0bc90ca488b9e3627be6bb4cc53ba405b9206f4367fd249d0e284e5fa24cf279' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='0bc90ca488b9e3627be6bb4cc53ba405b9206f4367fd249d0e284e5fa24cf279' original-version='18.1' source-build='2026.2.1 (20262.26.0708.1337)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='AegisLife_Master_Data_For_Tableau' inline='true' name='federated.17lw8vb1fy7c9619dbzh00twot7s' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='AegisLife_Master_Data_For_Tableau' name='textscan.0j7wnj907kh6nh1f9foiw1vrcjka'>
+            <connection class='textscan' directory='C:/Content file/Risk_Analytics_in_Insurance_Domain' filename='AegisLife_Master_Data_For_Tableau.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0j7wnj907kh6nh1f9foiw1vrcjka' name='AegisLife_Master_Data_For_Tableau.csv' table='[AegisLife_Master_Data_For_Tableau#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='customer_id' ordinal='0' />
+            <column datatype='string' name='full_name' ordinal='1' />
+            <column datatype='integer' name='age' ordinal='2' />
+            <column datatype='string' name='gender' ordinal='3' />
+            <column datatype='string' name='marital_status' ordinal='4' />
+            <column datatype='string' name='occupation' ordinal='5' />
+            <column datatype='string' name='region' ordinal='6' />
+            <column datatype='string' name='smoking_status' ordinal='7' />
+            <column datatype='string' name='pre_existing_illness' ordinal='8' />
+            <column datatype='real' name='risk_score' ordinal='9' />
+            <column datatype='date' name='date_joined' ordinal='10' />
+            <column datatype='string' name='policy_id' ordinal='11' />
+            <column datatype='string' name='product_type' ordinal='12' />
+            <column datatype='real' name='coverage_amount' ordinal='13' />
+            <column datatype='real' name='annual_premium' ordinal='14' />
+            <column datatype='date' name='policy_start_date' ordinal='15' />
+            <column datatype='date' name='policy_end_date' ordinal='16' />
+            <column datatype='string' name='agent_id' ordinal='17' />
+            <column datatype='string' name='status' ordinal='18' />
+            <column datatype='string' name='claim_id' ordinal='19' />
+            <column datatype='date' name='claim_date' ordinal='20' />
+            <column datatype='real' name='claim_amount' ordinal='21' />
+            <column datatype='string' name='claim_status' ordinal='22' />
+            <column datatype='string' name='claim_type' ordinal='23' />
+            <column datatype='string' name='fraud_flag' ordinal='24' />
+            <column datatype='integer' name='days_to_process' ordinal='25' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_id]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>customer_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>full_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[full_name]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>full_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[age]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>age</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>marital_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[marital_status]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>marital_status</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>occupation</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[occupation]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>occupation</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>smoking_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[smoking_status]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>smoking_status</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pre_existing_illness</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[pre_existing_illness]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>pre_existing_illness</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>risk_score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[risk_score]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>risk_score</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_joined</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date_joined]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>date_joined</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[policy_id]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>policy_id</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_type]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>product_type</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>coverage_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[coverage_amount]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>coverage_amount</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>annual_premium</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[annual_premium]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>annual_premium</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_start_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[policy_start_date]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>policy_start_date</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_end_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[policy_end_date]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>policy_end_date</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>agent_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[agent_id]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>agent_id</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>status</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>claim_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[claim_id]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>claim_id</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>claim_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[claim_date]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>claim_date</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>claim_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[claim_amount]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>claim_amount</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>claim_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[claim_status]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>claim_status</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>claim_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[claim_type]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>claim_type</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_flag</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[fraud_flag]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>fraud_flag</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>days_to_process</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[days_to_process]</local-name>
+            <parent-name>[AegisLife_Master_Data_For_Tableau.csv]</parent-name>
+            <remote-alias>days_to_process</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Fraud Rate %' datatype='real' default-format='p0.00%' name='[Calculation_2133386696957952]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [fraud_flag] = &apos;Yes&apos; THEN 1 ELSE 0 END) / COUNT([claim_id])' />
+      </column>
+      <column caption='Rejection Rate %' datatype='real' default-format='p0.00%' name='[Calculation_2133386697904130]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [claim_status] = &apos;Rejected&apos; THEN 1 ELSE 0 END) / COUNT([claim_id])' />
+      </column>
+      <column caption='Total Claims' datatype='integer' name='[Calculation_2133386702786563]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([claim_id])' />
+      </column>
+      <column caption='Avg Claim Amount' datatype='real' name='[Calculation_2133386702880772]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='AVG([claim_amount])' />
+      </column>
+      <column caption='Approval Rate' datatype='real' default-format='p0.00%' name='[Calculation_2133386703056901]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [claim_status] = &apos;Approved&apos; THEN 1 ELSE 0 END) / COUNT([claim_id])' />
+      </column>
+      <column caption='Loss Ratio' datatype='real' default-format='p0.00%' name='[Calculation_2133386703245318]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [claim_status] = &apos;Approved&apos; THEN [claim_amount] ELSE 0 END) / SUM([annual_premium])' />
+      </column>
+      <column caption='AegisLife_Master_Data_For_Tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]' role='measure' type='quantitative' />
+      <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+      <column caption='Agent Id' datatype='string' name='[agent_id]' role='dimension' type='nominal' />
+      <column caption='Annual Premium' datatype='real' name='[annual_premium]' role='measure' type='quantitative' />
+      <column caption='Claim Amount' datatype='real' name='[claim_amount]' role='measure' type='quantitative' />
+      <column caption='Claim Date' datatype='date' name='[claim_date]' role='dimension' type='ordinal' />
+      <column caption='Claim Id' datatype='string' name='[claim_id]' role='dimension' type='nominal' />
+      <column caption='Claim Status' datatype='string' name='[claim_status]' role='dimension' type='nominal' />
+      <column caption='Claim Type' datatype='string' name='[claim_type]' role='dimension' type='nominal' />
+      <column caption='Coverage Amount' datatype='real' name='[coverage_amount]' role='measure' type='quantitative' />
+      <column caption='Customer Id' datatype='string' name='[customer_id]' role='dimension' type='nominal' />
+      <column caption='Date Joined' datatype='date' name='[date_joined]' role='dimension' type='ordinal' />
+      <column caption='Days To Process' datatype='integer' name='[days_to_process]' role='measure' type='quantitative' />
+      <column caption='Fraud Flag' datatype='string' name='[fraud_flag]' role='dimension' type='nominal' />
+      <column caption='Full Name' datatype='string' name='[full_name]' role='dimension' type='nominal' />
+      <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal' />
+      <column caption='Marital Status' datatype='string' name='[marital_status]' role='dimension' type='nominal' />
+      <column caption='Occupation' datatype='string' name='[occupation]' role='dimension' type='nominal' />
+      <column caption='Policy End Date' datatype='date' name='[policy_end_date]' role='dimension' type='ordinal' />
+      <column caption='Policy Id' datatype='string' name='[policy_id]' role='dimension' type='nominal' />
+      <column caption='Policy Start Date' datatype='date' name='[policy_start_date]' role='dimension' type='ordinal' />
+      <column caption='Pre Existing Illness' datatype='string' name='[pre_existing_illness]' role='dimension' type='nominal' />
+      <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+      <column caption='Risk Score' datatype='real' name='[risk_score]' role='measure' type='quantitative' />
+      <column caption='Smoking Status' datatype='string' name='[smoking_status]' role='dimension' type='nominal' />
+      <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='C:/Content file/Risk_Analytics_in_Insurance_Domain/AegisLife_Master_Data_For_Tableau.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/24/2026 02:42:05 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='AegisLife_Master_Data_For_Tableau' increment-value='%null%' refresh-type='create' rows-inserted='1406' timestamp-start='2026-10-24 14:42:05.214' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>customer_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customer_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>815</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>full_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[full_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>full_name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>815</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>age</remote-alias>
+              <ordinal>2</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>52</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gender</remote-alias>
+              <ordinal>3</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>marital_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[marital_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>marital_status</remote-alias>
+              <ordinal>4</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>occupation</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[occupation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>occupation</remote-alias>
+              <ordinal>5</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>region</remote-alias>
+              <ordinal>6</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>smoking_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[smoking_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>smoking_status</remote-alias>
+              <ordinal>7</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pre_existing_illness</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[pre_existing_illness]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pre_existing_illness</remote-alias>
+              <ordinal>8</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>risk_score</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[risk_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>risk_score</remote-alias>
+              <ordinal>9</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>94</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date_joined</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date_joined]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date_joined</remote-alias>
+              <ordinal>10</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>678</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[policy_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_id</remote-alias>
+              <ordinal>11</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1008</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>product_type</remote-alias>
+              <ordinal>12</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>coverage_amount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[coverage_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>coverage_amount</remote-alias>
+              <ordinal>13</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1008</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>annual_premium</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[annual_premium]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>annual_premium</remote-alias>
+              <ordinal>14</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1008</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_start_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[policy_start_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_start_date</remote-alias>
+              <ordinal>15</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>697</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_end_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[policy_end_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_end_date</remote-alias>
+              <ordinal>16</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>668</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>agent_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[agent_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>agent_id</remote-alias>
+              <ordinal>17</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>291</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>status</remote-alias>
+              <ordinal>18</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>claim_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[claim_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>claim_id</remote-alias>
+              <ordinal>19</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1406</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>claim_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[claim_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>claim_date</remote-alias>
+              <ordinal>20</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>790</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>claim_amount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[claim_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>claim_amount</remote-alias>
+              <ordinal>21</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1406</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>claim_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[claim_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>claim_status</remote-alias>
+              <ordinal>22</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>claim_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[claim_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>claim_type</remote-alias>
+              <ordinal>23</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>fraud_flag</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[fraud_flag]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fraud_flag</remote-alias>
+              <ordinal>24</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>days_to_process</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[days_to_process]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>days_to_process</remote-alias>
+              <ordinal>25</ordinal>
+              <family>AegisLife_Master_Data_For_Tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>58</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='AegisLife_Master_Data_For_Tableau.csv' id='AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513'>
+            <properties context=''>
+              <relation connection='textscan.0j7wnj907kh6nh1f9foiw1vrcjka' name='AegisLife_Master_Data_For_Tableau.csv' table='[AegisLife_Master_Data_For_Tableau#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='customer_id' ordinal='0' />
+                  <column datatype='string' name='full_name' ordinal='1' />
+                  <column datatype='integer' name='age' ordinal='2' />
+                  <column datatype='string' name='gender' ordinal='3' />
+                  <column datatype='string' name='marital_status' ordinal='4' />
+                  <column datatype='string' name='occupation' ordinal='5' />
+                  <column datatype='string' name='region' ordinal='6' />
+                  <column datatype='string' name='smoking_status' ordinal='7' />
+                  <column datatype='string' name='pre_existing_illness' ordinal='8' />
+                  <column datatype='real' name='risk_score' ordinal='9' />
+                  <column datatype='date' name='date_joined' ordinal='10' />
+                  <column datatype='string' name='policy_id' ordinal='11' />
+                  <column datatype='string' name='product_type' ordinal='12' />
+                  <column datatype='real' name='coverage_amount' ordinal='13' />
+                  <column datatype='real' name='annual_premium' ordinal='14' />
+                  <column datatype='date' name='policy_start_date' ordinal='15' />
+                  <column datatype='date' name='policy_end_date' ordinal='16' />
+                  <column datatype='string' name='agent_id' ordinal='17' />
+                  <column datatype='string' name='status' ordinal='18' />
+                  <column datatype='string' name='claim_id' ordinal='19' />
+                  <column datatype='date' name='claim_date' ordinal='20' />
+                  <column datatype='real' name='claim_amount' ordinal='21' />
+                  <column datatype='string' name='claim_status' ordinal='22' />
+                  <column datatype='string' name='claim_type' ordinal='23' />
+                  <column datatype='string' name='fraud_flag' ordinal='24' />
+                  <column datatype='integer' name='days_to_process' ordinal='25' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.17lw8vb1fy7c9619dbzh00twot7s'>
+      <datasources>
+        <datasource caption='AegisLife_Master_Data_For_Tableau' name='federated.17lw8vb1fy7c9619dbzh00twot7s' />
+      </datasources>
+      <datasource-dependencies datasource='federated.17lw8vb1fy7c9619dbzh00twot7s'>
+        <column caption='Claim Amount' datatype='real' name='[claim_amount]' role='measure' type='quantitative' />
+        <column caption='Claim Date' datatype='date' name='[claim_date]' role='dimension' type='ordinal' />
+        <column caption='Claim Status' datatype='string' name='[claim_status]' role='dimension' type='nominal' />
+        <column-instance column='[claim_date]' derivation='Month' name='[mn:claim_date:ok]' pivot='key' type='ordinal' />
+        <column-instance column='[claim_status]' derivation='None' name='[none:claim_status:nk]' pivot='key' type='nominal' />
+        <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+        <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+        <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+        <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+        <column-instance column='[claim_amount]' derivation='Sum' name='[sum:claim_amount:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]'>
+        <groupfilter function='level-members' level='[mn:claim_date:ok]' />
+      </filter>
+      <filter class='categorical' column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:claim_status:nk]' member='&quot;Approved&quot;' />
+          <groupfilter function='member' level='[none:claim_status:nk]' member='&quot;Pending&quot;' />
+          <groupfilter function='member' level='[none:claim_status:nk]' member='&quot;Rejected&quot;' />
+        </groupfilter>
+      </filter>
+      <filter class='categorical' column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:product_type:nk]' member='&quot;Health&quot;' />
+          <groupfilter function='member' level='[none:product_type:nk]' member='&quot;Property&quot;' />
+          <groupfilter function='member' level='[none:product_type:nk]' member='&quot;Term&quot;' />
+          <groupfilter function='member' level='[none:product_type:nk]' member='&quot;Vehicle&quot;' />
+          <groupfilter function='member' level='[none:product_type:nk]' member='&quot;Whole&quot;' />
+        </groupfilter>
+      </filter>
+      <filter class='categorical' column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]'>
+        <groupfilter function='level-members' level='[none:region:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='quantitative' column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]' included-values='in-range' />
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Agent Comparison'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AegisLife_Master_Data_For_Tableau' name='federated.17lw8vb1fy7c9619dbzh00twot7s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17lw8vb1fy7c9619dbzh00twot7s'>
+            <column caption='Total Claims' datatype='integer' name='[Calculation_2133386702786563]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([claim_id])' />
+            </column>
+            <column caption='AegisLife_Master_Data_For_Tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513]' role='measure' type='quantitative' />
+            <column caption='Agent Id' datatype='string' name='[agent_id]' role='dimension' type='nominal' />
+            <column caption='Claim Amount' datatype='real' name='[claim_amount]' role='measure' type='quantitative' />
+            <column caption='Claim Date' datatype='date' name='[claim_date]' role='dimension' type='ordinal' />
+            <column caption='Claim Id' datatype='string' name='[claim_id]' role='dimension' type='nominal' />
+            <column caption='Claim Status' datatype='string' name='[claim_status]' role='dimension' type='nominal' />
+            <column-instance column='[claim_date]' derivation='Month' name='[mn:claim_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[agent_id]' derivation='None' name='[none:agent_id:nk]' pivot='key' type='nominal' />
+            <column-instance column='[claim_status]' derivation='None' name='[none:claim_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[claim_amount]' derivation='Sum' name='[sum:claim_amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386702786563]' derivation='User' name='[usr:Calculation_2133386702786563:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:agent_id:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNT([__tableau_internal_object_id__].[AegisLife_Master_Data_For_Tableau.csv_8A25248BE247400887974301195B9513])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:agent_id:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:agent_id:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386702786563:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:agent_id:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386702786563:qk]</rows>
+        <cols>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:agent_id:nk]</cols>
+      </table>
+      <simple-id uuid='{0AB982AF-5684-4A97-9AD1-DF72EA41890A}' />
+    </worksheet>
+    <worksheet name='Claims Trend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AegisLife_Master_Data_For_Tableau' name='federated.17lw8vb1fy7c9619dbzh00twot7s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17lw8vb1fy7c9619dbzh00twot7s'>
+            <column caption='Claim Amount' datatype='real' name='[claim_amount]' role='measure' type='quantitative' />
+            <column caption='Claim Date' datatype='date' name='[claim_date]' role='dimension' type='ordinal' />
+            <column caption='Claim Status' datatype='string' name='[claim_status]' role='dimension' type='nominal' />
+            <column-instance column='[claim_date]' derivation='Month' name='[mn:claim_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[claim_status]' derivation='None' name='[none:claim_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[claim_amount]' derivation='Sum' name='[sum:claim_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]</rows>
+        <cols>[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]</cols>
+      </table>
+      <simple-id uuid='{B4EE7D1C-AFED-4F89-87FE-74461502E7BF}' />
+    </worksheet>
+    <worksheet name='Executive KPIs'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AegisLife_Master_Data_For_Tableau' name='federated.17lw8vb1fy7c9619dbzh00twot7s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17lw8vb1fy7c9619dbzh00twot7s'>
+            <column caption='Fraud Rate %' datatype='real' default-format='p0.00%' name='[Calculation_2133386696957952]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [fraud_flag] = &apos;Yes&apos; THEN 1 ELSE 0 END) / COUNT([claim_id])' />
+            </column>
+            <column caption='Rejection Rate %' datatype='real' default-format='p0.00%' name='[Calculation_2133386697904130]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [claim_status] = &apos;Rejected&apos; THEN 1 ELSE 0 END) / COUNT([claim_id])' />
+            </column>
+            <column caption='Total Claims' datatype='integer' name='[Calculation_2133386702786563]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([claim_id])' />
+            </column>
+            <column caption='Avg Claim Amount' datatype='real' name='[Calculation_2133386702880772]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([claim_amount])' />
+            </column>
+            <column caption='Approval Rate' datatype='real' default-format='p0.00%' name='[Calculation_2133386703056901]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [claim_status] = &apos;Approved&apos; THEN 1 ELSE 0 END) / COUNT([claim_id])' />
+            </column>
+            <column caption='Loss Ratio' datatype='real' default-format='p0.00%' name='[Calculation_2133386703245318]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [claim_status] = &apos;Approved&apos; THEN [claim_amount] ELSE 0 END) / SUM([annual_premium])' />
+            </column>
+            <column caption='Annual Premium' datatype='real' name='[annual_premium]' role='measure' type='quantitative' />
+            <column caption='Claim Amount' datatype='real' name='[claim_amount]' role='measure' type='quantitative' />
+            <column caption='Claim Date' datatype='date' name='[claim_date]' role='dimension' type='ordinal' />
+            <column caption='Claim Id' datatype='string' name='[claim_id]' role='dimension' type='nominal' />
+            <column caption='Claim Status' datatype='string' name='[claim_status]' role='dimension' type='nominal' />
+            <column caption='Fraud Flag' datatype='string' name='[fraud_flag]' role='dimension' type='nominal' />
+            <column-instance column='[claim_date]' derivation='Month' name='[mn:claim_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[claim_status]' derivation='None' name='[none:claim_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[claim_amount]' derivation='Sum' name='[sum:claim_amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386696957952]' derivation='User' name='[usr:Calculation_2133386696957952:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386697904130]' derivation='User' name='[usr:Calculation_2133386697904130:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386702786563]' derivation='User' name='[usr:Calculation_2133386702786563:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386702880772]' derivation='User' name='[usr:Calculation_2133386702880772:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386703056901]' derivation='User' name='[usr:Calculation_2133386703056901:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386703245318]' derivation='User' name='[usr:Calculation_2133386703245318:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386703056901:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386702880772:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386696957952:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386703245318:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386697904130:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386702786563:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[:Measure Names]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[Multiple Values]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='18'>&lt;</run>
+                <run bold='true' fontsize='18'>[federated.17lw8vb1fy7c9619dbzh00twot7s].[Multiple Values]</run>
+                <run bold='true' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.17lw8vb1fy7c9619dbzh00twot7s].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{6AA05C0E-3B40-4986-80E0-9164166D72AB}' />
+    </worksheet>
+    <worksheet name='Product Donut'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AegisLife_Master_Data_For_Tableau' name='federated.17lw8vb1fy7c9619dbzh00twot7s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17lw8vb1fy7c9619dbzh00twot7s'>
+            <column caption='Total Claims' datatype='integer' name='[Calculation_2133386702786563]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([claim_id])' />
+            </column>
+            <column caption='MIN(0)' datatype='integer' name='[Calculation_2133386706092040]' role='measure' type='quantitative' user:unnamed='Product Donut'>
+              <calculation class='tableau' formula='MIN(0)' />
+            </column>
+            <column caption='MIN(0)' datatype='integer' name='[Calculation_2133386706182154]' role='measure' type='quantitative' user:unnamed='Product Donut'>
+              <calculation class='tableau' formula='MIN(0)' />
+            </column>
+            <column caption='Claim Amount' datatype='real' name='[claim_amount]' role='measure' type='quantitative' />
+            <column caption='Claim Date' datatype='date' name='[claim_date]' role='dimension' type='ordinal' />
+            <column caption='Claim Id' datatype='string' name='[claim_id]' role='dimension' type='nominal' />
+            <column caption='Claim Status' datatype='string' name='[claim_status]' role='dimension' type='nominal' />
+            <column-instance column='[claim_date]' derivation='Month' name='[mn:claim_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[claim_status]' derivation='None' name='[none:claim_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[claim_amount]' derivation='Sum' name='[sum:claim_amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386702786563]' derivation='User' name='[usr:Calculation_2133386702786563:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386706092040]' derivation='User' name='[usr:Calculation_2133386706092040:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2133386706182154]' derivation='User' name='[usr:Calculation_2133386706182154:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]</column>
+            <column>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706182154:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <format attr='display' class='0' field='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706182154:qk]' scope='rows' value='false' />
+            <format attr='display' class='0' field='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706092040:qk]' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706092040:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]' />
+              <wedge-size column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386702786563:qk]' />
+              <color column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[:Measure Names]' />
+              <text column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]' />
+              <text column='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386702786563:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='5.9130978584289551' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706182154:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#ffffff' />
+                <format attr='size' value='4.1456303596496582' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706092040:qk] + [federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706182154:qk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{3F22C968-1E5B-4DB1-B196-149DB45672C2}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='AegisLife_Master_Data_For_Tableau' name='federated.17lw8vb1fy7c9619dbzh00twot7s' />
+      </datasources>
+      <datasource-dependencies datasource='federated.17lw8vb1fy7c9619dbzh00twot7s'>
+        <column caption='Claim Amount' datatype='real' name='[claim_amount]' role='measure' type='quantitative' />
+        <column caption='Claim Date' datatype='date' name='[claim_date]' role='dimension' type='ordinal' />
+        <column caption='Claim Status' datatype='string' name='[claim_status]' role='dimension' type='nominal' />
+        <column-instance column='[claim_date]' derivation='Month' name='[mn:claim_date:ok]' pivot='key' type='ordinal' />
+        <column-instance column='[claim_status]' derivation='None' name='[none:claim_status:nk]' pivot='key' type='nominal' />
+        <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+        <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+        <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+        <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+        <column-instance column='[claim_amount]' derivation='Sum' name='[sum:claim_amount:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98244' id='9' param='horz' type-v2='layout-flow' w='99034' x='483' y='878'>
+            <zone h='98244' id='7' type-v2='layout-basic' w='91551' x='483' y='878'>
+              <zone h='26345' id='3' name='Executive KPIs' w='91551' x='483' y='878'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='71899' id='5' name='Claims Trend' w='32046' x='483' y='27223'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='71899' id='6' name='Product Donut' w='29813' x='62221' y='27223'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='71899' id='11' name='Agent Comparison' w='29692' x='32529' y='27223'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='124' h='98244' id='8' is-fixed='true' param='vert' type-v2='layout-flow' w='7483' x='92034' y='878'>
+              <zone h='14050' id='12' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]' type-v2='filter' values='database' w='7483' x='92034' y='878'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='35457' id='13' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]' type-v2='filter' values='database' w='7483' x='92034' y='14928'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='19100' id='14' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]' type-v2='filter' values='database' w='7483' x='92034' y='50385'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='21624' id='15' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]' type-v2='filter' values='database' w='7483' x='92034' y='69485'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8013' id='16' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]' type-v2='filter' values='database' w='7483' x='92034' y='91109'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1400' minheight='1400' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='18' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98244' id='17' param='vert' type-v2='layout-flow' w='99034' x='483' y='878'>
+                <zone fixed-size='203' h='26345' id='3' is-fixed='true' name='Executive KPIs' w='91551' x='483' y='878'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='14050' id='12' mode='checkdropdown' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]' type-v2='filter' values='database' w='7483' x='92034' y='878'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='35457' id='13' mode='checkdropdown' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[mn:claim_date:ok]' type-v2='filter' values='database' w='7483' x='92034' y='14928'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='19100' id='14' mode='checkdropdown' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]' type-v2='filter' values='database' w='7483' x='92034' y='50385'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='21624' id='15' mode='checkdropdown' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]' type-v2='filter' values='database' w='7483' x='92034' y='69485'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8013' id='16' name='Claims Trend' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[sum:claim_amount:qk]' type-v2='filter' values='database' w='7483' x='92034' y='91109'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='71899' id='5' is-fixed='true' name='Claims Trend' w='32046' x='483' y='27223'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='71899' id='11' is-fixed='true' name='Agent Comparison' w='29692' x='32529' y='27223'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='71899' id='6' is-fixed='true' name='Product Donut' w='29813' x='62221' y='27223'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{A95119DA-53C8-4BBE-881E-B68252EDF80E}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Executive KPIs'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[:Measure Names]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{26DF5459-E60F-4506-9CA4-18AEF92739C4}' />
+    </window>
+    <window class='worksheet' name='Claims Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:claim_status:nk]</field>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]</field>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:region:nk]</field>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[yr:claim_date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{D363CF24-06FE-49E6-9AC8-3AF25157E0CD}' />
+    </window>
+    <window class='worksheet' name='Product Donut'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]&#10;[federated.17lw8vb1fy7c9619dbzh00twot7s].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <selection-collection>
+          <node-selection select-tuples='false'>
+            <oriented-node-reference orientation='vertical'>
+              <node-reference>
+                <axis>[federated.17lw8vb1fy7c9619dbzh00twot7s].[usr:Calculation_2133386706092040:qk]</axis>
+              </node-reference>
+              <page-reference />
+            </oriented-node-reference>
+          </node-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[:Measure Names]</field>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:product_type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{827E63C0-6D8C-4381-A897-DA2C157022EC}' />
+    </window>
+    <window class='worksheet' name='Agent Comparison'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.17lw8vb1fy7c9619dbzh00twot7s].[none:agent_id:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8FC5F27C-8ED5-4277-BA1B-3A972E07CE5D}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Agent Comparison'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Claims Trend'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Executive KPIs'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Product Donut'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{A7115A8B-A13E-4BBE-9425-B88D08FED660}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Agent Comparison' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAANNElEQVR4nO3dSW8b6Z0G8KcW7juLImUttmy1uzt20J2lAyQ5BHA7SILMBEgCBJ178h3y
+      BSbfYTDHOY2BHDKYQy6ZDZgEaHSMXux2S5a1U1xFUkVxJ6sqB3c8cau6myqTr1R+n99NIgk+
+      cPFRLfz7LcVxHAdEklIvOgDRRWIBSGosAL1URu0S/vV3f3jud7b9/FH+5uYmAODx+x9AF5aM
+      SID37z9EImhhb+tDvLdxhJDqoFmpIbN0FajtYRRN4/BwH9nCKuqlEvcA9HIpHzewEJ3gvQ92
+      oKoKJqMhqtUKAqEIVlZuIBqNYHXRgKo8fb7Cq0D0MnEcBwqAXruBd/9yH7nVW7i1fgVQtGcf
+      etu2oCgaFOUFC2DbNizLgqIoM4pPJNb05wCOje2dPayvr+Fgdw9aJIHlxQU4jgNN0+YYkWh+
+      pj4HsCdjdAZDAApisQja7dM5xiISY+oCqIEQIkENsG0kMjlYo/48cxEJMfUh0HjYg6qoqDZa
+      GPY6yF9ZmmcuIiFe+CqQZVk8ByDf4vcAJDUWgKTGApDUWACSGgtAUmMBSGrTF8BxsLO7CwAo
+      7u/gqFKfVyYiYab+IsyejNDuPv32d/HKEja39nAlb8C27TPP3TpqzS7h58gmwjCSkS98TrF+
+      iv5oMtcckaCOlYWEL3I02n00TwdzzQEAN5czvskxdQHUQAjRkA7AwebjLbz6ldtQFAWqqkJV
+      n9+R/Oaf/+gp8Hn88u3b+OXdr37hc/7lP+7j4e5891Rfvb6Af/r1277I8Z/3d/Fv//XxXHMA
+      wO9/+45vcpx/FOK4gWg4gkq1jtWlAgBczDi0okzxviJy+SiHoO3kpxxTFyAQiuKVV155+kMu
+      9yK5iC4NXgUiqbEAJDUWgKTGApDUWACSGgtAUmMBSGosAEmNBSCpnWNdoCHuf/gAALC/+QHq
+      p+O5hSISZepRCEULIB4JAQAKRhKVkQPDtmHbNi5ieVHbtjGZfPGEpYhcjuP4Jofb5O48+CnH
+      1AWwxiMcH9eRyxfQqx2joYexZixd2NKIqqpC1784voghPUVRfJPjs1O78+KnHFMXQNODeOub
+      b0HVNCTW30RB4ekD+d/0h0CqilAo9OmreF8NejnwzzhJjQUgqbEAJDUWgKTGApDUWACSGgtA
+      UmMBSGosAEntXNOg73/0EACw/fgT7BVLcwtFJMo5RiECiIQDAHpQ9SycUQ82p0E5DerCTzmm
+      nwadjNBqNtEy8+h1j6HoOlRV5TQop0HP8FOO6RfH1QN48403oesB3Hx1HYoWeOGARBdt+gKo
+      GqLR6Kc/8cNPLwdeBSKpsQAkNRaApMYCkNRYAJIaC0BSYwFIaiwASY0FIKmdvwD2EA8ffIzN
+      J7tziEMklqcVrmzbRqvVgm1f4zQop0HP8FOO8xdADSGXTaBnqZwGBadB3fgph6c9wJWVa8Lu
+      9k00T54KIOIvGpEIvApEUmMBSGosAEmNBSCpsQAkNRaApMYCkNRYAJKapwJ0T9voD0ezzkIk
+      nIcCTLC7d4id7Z3ZpyES7PyjELYFa2JB03SuDQpOg7rxU47zF0DREI2GoAYjnAYFp0Hd+CmH
+      hwLouPnaa14zEV0qvApEUmMBSGquBTBNU3QOogvhWoB79+6xBCSFzz0EunfvHjY2NkRmIRLO
+      9SrQnTt3ROcguhCuBbj5yjomEwudXl90HiKhXAvQLX+Cf/+/J+g7Dn71zk9FZyISxvUcILJw
+      HZGghq+9ekN0HiKhXAswbB1igDACofDZB+0JyqUSSpXavLMRzZ3rIZDjOBgMBhgMh2cfVDQU
+      Cnlsbe/CKSzAcRxhw02fzfhl7+tAwBAafJRD0NCin3K47gFC8Rwi6hBmu3P2QUVBvXSAxdXr
+      MwlJdJFc9wD7h0cI6gpG47Hri8IpA6nI05cqiiJsuu/vTfO+CgRMYcJHOQSt6OenHK7PWF1e
+      RNPsYDhwvwyaSqZePB3RJeBaAHvUw9LKGvpu5wBELxGXQyAL9x/sIKQCq8vL4hMRCeRSABWZ
+      /CJuLS2jXKmKT0QkkMshkILNjQ2oqopHjz4Rn4hIINdzgLt33wYAvH33rtAwRKK5HAJN8Kf/
+      +W/0LCCUzOEfvv898amIBHHZA+j4wY9/hGg4hFAgID4RkUCuX4T167uo9nUk7BPReYiEcj0H
+      CERS+Pa3voFMIi46D5FQrnuA7a1NPKwDKwXD9UXF/R2okRSW8u6PE/mFawHWX7+Nj4vvolJ1
+      m6Yb4OCwjqs3olwaEVwa0Y2fcrgWwJqMAC0Ia+I2DKcjk0mjc2pCXVrk0ohcGvEMP+VwfcZO
+      uYOf/+SHn7PhdFxbW4KteLrFMNGl4vopfu/P/4tS6QiheAbf+85bZx6PxhJzD0YkgmsB/vFn
+      v0AulxOdhUg414MxfvhJFlwcl6TGApDUWACSGgtAUmMBSGosAEmNBSCpeSrA441HqDdas85C
+      JJyngR5NBdqnHRiZFKdBOQ16hp9yeCjABLoewWmvxxtlg9OgbvyUw0MBdFxduwYIWt+RaJ48
+      HQIpF7AYLtE88JNMUmMBSGosAEmNBSCpsQAkNRaApMYCkNRYAJKatwI4DsafcwdJIj/xVIBa
+      +QAPN7ZnnYVIuHOPQjiTPvZLTVifrgvKaVBOg36Wn3KcfxZIC+MbX38D5UqF06DgNKgbP+U4
+      dxJFUaBpGlZ4C1V6CfAqEEmNBSCpsQAkNRaApMYCkNRYAJIaC0BSYwFIaiwASc1DARxUS0U0
+      zdPZpyESzMO6QA6i8SQOj46QSb729DcXMAwHx5nifUXk8lEOQdvJTznOXwBHgTUewHaUZ28i
+      arrvuRhTvK+If2fH+fLpxsuTQ8wHz085PBRggpbZRSqdhqIoz4bjRFNU9UvfV9QUpm9yCJrC
+      9FOO8xdADeD6jeteMxFdKrwKRFJjAUhqLABJjQUgqbEAJDUWgKTGApDUWACSGgtAUvNUgGa9
+      gqbZmXUWIuE83SVSD0VRLB4ik3wdAKdBfZPjEk1hXpYcnsaha+Uilq9ev7BJUIDToN5yXJ4p
+      zMuSw0MBLEwmQLvdRipeuLC1QTkN6iHHJZrCvCw5PN0p/vXbtzxGIrpceBWIpMYCkNRYAJIa
+      C0BSYwFIaiwASY0FIKmxACQ1FoCk5qkA1cNtnPSsWWchEs7TNGhYHaPVt5AMK7xRNm+UfYaf
+      cniaBg0Gg7BtC6oa5I2yeaPsM/yUw9Py6M2+isDY9BiL6PLwsAdQsXx1beZBiC4CrwKR1FgA
+      khoLQFJjAUhqLABJjQUgqXkqQHFvB+VaY9ZZiITzUIABRnYY/Q6/CCP/8/RFmDUZAwqH4cj/
+      PBQgCCMbhhrMzT4NkWCepkGzuQKAp9N0bpN979yZ/8JZt64ZsKz/3ws5jnNm6OzO167i9tp8
+      i5pPR5/L4ZblsuS4dc0Qsm38lENxXnBW17ZtYdN9fsgBXJ4szPHlOV64ANPqtk0E40noioOj
+      wyKMhQWYpgk9GEZIczCYAJlEGJXjNpYKWdTqDaQyBszjCtL5JYQDsxm5niZHLptGr9eHptg4
+      aXcQi8XQ7XYRisSQSSVmksMeD9AdAfFoCI1aGcF4BsOOCctRkUrFYJodLBTyGPR6iMViaNSr
+      0MNxqPYIgwmwYGTE5cjnUT46wvLKMqqlItL5JUz6bQwmKnLZ1ExyAA5Ms41UKoVOu4XeGAip
+      NvrDMVKpFEzTRCpjoNOqI54tIBJQYbbbSCaT6PX6iMWint5VWC0r5T0cFGvYfrwJo7AI23HQ
+      PDlBOpVAtVpHOplAtz9EcNjE1pN9KPEMnNMyxmEDeztPhOYwm3Vsbe8hGI4iqlk46VnIZVOo
+      Vmszy1E8LKFUPkLtaA9OKAkNNjKhMZrjIEpHZWSyGUz6HXz0cANwRmg0u4hHI88yisxRPthB
+      Mp3Eo/fffbY9JraCWuVoZjmGZhUfbu7DHpo4qHYQCwcQT6bQPDlBr16CEs8gYJk4GQdxuLeD
+      WvkAW7uHz7aVV0IK4NhDlGsdNOoVQAtg2DGxf1iEpmnQNQ2GkcGHDx7CGvbQ0VK4sbaMcbOM
+      kjlB//gQ3f5IaI60kUcsFICqqqi0ulgtpFEpFnH1+vWZ5ACA40YV1UoNnaGFaMDB5tY2dF2H
+      putYLCxgf/MjtJ0ocukkHGhIJkJ4tPn4WUaROUqnNuLxOMLJ7LPtcdo6hlFYmlmO3cMqYnYb
+      5eMWIokkPnrwCJqmQ9M0JAtLGDfLePJ4C6FoAroOlCtNjHqnSHy6rbzydBJ8XsNOF1//9ncx
+      PG0hoNgo1VtYWChAcZ7+l7VupwPDMNDtDQAbOO32MRyNkcsvwmzUYRSWheZoHVcxGA3QGwxg
+      GHkAQCSVRTQwq78XFtbWv4J40MFACeHg4AC5hTwQjMGIB9HvHQOhNMJ2F4PRAI3jJnr9AQwj
+      h27nFIZhCM3xxkoBTx4/wZXVVTSrZRiFZTQq+5h0u4CRnkmS/NIqstk0mk0To2YFmdzTiwZG
+      NovRcIDhaIzF9TdxUttHLLWAGzduotE4Rvtv22o4RtRDEf4KuYbNWaArcygAAAAASUVORK5C
+      YII=
+    </thumbnail>
+    <thumbnail height='192' name='Claims Trend' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      n795VgghxDO//ol4cccRkUwmhRBCRAY6xOe+/G0Rj4ZE30BACCHE+t/9TDy/pW6aSjZ5EkN+
+      8e1vf0/8zw+/Ieo7/eJ3P/u22Hu8V+haUnz18/8svEPx0bTf+9cviOa+kEiEesWnP/810V6/
+      XXzjJ48IXRfisf/6jnjj4FHxwAM/FanBdvGDn/1WvPHSU6Kpy39GnrO0BlAYCvSyfv16Xtu2
+      n+8++FO03gbUIQ8P/9+vEFY3/+++D3HKbfbGG67kF//zEPZ4Dytvvp1UPElBjoWHH36YhKZw
+      7733kGPX2La7jjk5TiIpwY7XXkY1WvngnbdjngWxQQoKC9m/83W27XqTj3z0HlLxFLku43AZ
+      dJWP3ncfhQUF7Nn6Cjv3HuSej9wzeq27qIK+Z//A888r+AajqN09GJnLxhee5+WXN3Dzh/8J
+      s9WBIznA0088Rmu/kU9+eP4MlvYsCJ1nn3icW+/+GPUbfwPAvIWLeOPlZ+iqnIOeiNIfSpCb
+      YQbAG0kwx5WByeTAoAXo7PRQVlmBokBlVQUnPQOUFNh47Y09VJW78cdS9GzZyD5M3Pnhu7Ce
+      enmmU+GTRdd1oeu6EEIXTfteFQ/896MilUoJffis+LdPf1x4hkbSainx2c98WsRSukhGA+LT
+      n/vSmLSP/vzb4vXaVqHruoiG/eLxPzwpXvjD/4nDJ33iN//7Y9HeH52hUo5l8/OPiu/9/BER
+      jQ9/ud9ahkd+8g2x9XCb2PDEQ+I/HvqDiCVSZ1w/FAqIlpZW8cRDD4qXdh4deX5CRMMD4nOf
+      /byIxqLiG1/+vNi878joudlEsKdZ/N39Hxdf//rXxb133S6+8t2fibimC19vlzjR1ib+9Quf
+      F7631ADf+NJnhScQFVo8ID71mS+Kpjf/Ir7/iz8KXQjx9MM/Fht2HxO6rotEbEj87tHfi83r
+      HxXb6zvFU7/+qTjqCY/eZ1bWANH+dh785ePMq57L8UP7WHzTPWzf+DQ7j3biNGuEnNUU2AT/
+      /vlP8KkHfs3Sqnz+55cPk5Hsp2zBlZys282j67dQnJ9FbeMA3/27YhTgleef4dqb7kLvqmX9
+      +qcZ8ifJybTMdHFBaDz/3HrMJUt58Ec/oLBqCWsX5vD7l3ZQnOvkYGuIOyrc/PsPN+KuXs6P
+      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
+      /wdyskctYNvnDQAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Executive KPIs' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Product Donut' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
